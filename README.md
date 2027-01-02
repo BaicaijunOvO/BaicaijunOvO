@@ -10,8 +10,7 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-62B47A?style=flat-square&logo=minecraft&logoColor=white)
 ![OneBot V11](https://img.shields.io/badge/OneBot_V11-7AA2F7?style=flat-square&logo=chatbot&logoColor=white)
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=BaicaijunOvO&show_icons=true&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BaicaijunOvO&layout=compact&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" />
+<img height="145" src="https://github-stats-extended.vercel.app/api?username=BaicaijunOvO&show_icons=true&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&card_width=380" /> <img height="145" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BaicaijunOvO&layout=compact&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaicaijunOvO/BaicaijunOvO/output/snake-dark.svg?v=4">
